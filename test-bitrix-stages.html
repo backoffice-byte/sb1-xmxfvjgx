@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Test Bitrix Stages</title>
+</head>
+<body>
+    <h1>Buscar Stages do Bitrix</h1>
+    <button onclick="fetchStages()">Buscar Stages do Pipeline 16</button>
+    <pre id="result"></pre>
+
+    <script>
+    async function fetchStages() {
+        const resultEl = document.getElementById('result');
+        resultEl.textContent = 'Buscando...';
+
+        try {
+            const BITRIX_WEBHOOK = 'https://hagperformance.bitrix24.com.br/rest/10/gzrhuqbaibutce2s';
+
+            // Buscar stages/status do pipeline 16 (Unicesumar Graduação)
+            const url = `${BITRIX_WEBHOOK}/crm.status.list.json?filter[ENTITY_ID]=DEAL_STAGE_16`;
+
+            const response = await fetch(url);
+            const data = await response.json();
+
+            resultEl.textContent = JSON.stringify(data, null, 2);
+
+            // Procurar por "Aprovado Alexandre"
+            if (data.result) {
+                const aprovadoStage = data.result.find(s =>
+                    s.NAME && s.NAME.toLowerCase().includes('aprovado') && s.NAME.toLowerCase().includes('alexandre')
+                );
+
+                if (aprovadoStage) {
+                    console.log('✅ Stage encontrado:', aprovadoStage);
+                    console.log('📌 STAGE_ID correto:', aprovadoStage.STATUS_ID);
+                    alert(`Stage encontrado!\n\nNome: ${aprovadoStage.NAME}\nSTAGE_ID: ${aprovadoStage.STATUS_ID}`);
+                }
+            }
+        } catch (error) {
+            resultEl.textContent = 'Erro: ' + error.message;
+            console.error(error);
+        }
+    }
+    </script>
+</body>
+</html>

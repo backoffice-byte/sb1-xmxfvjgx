@@ -1,0 +1,328 @@
+{
+  "Unicesumar Graduação": [
+    {
+      "section": "nao_critica",
+      "category": "Comunicação",
+      "item": "Padrão e personalização atendimento",
+      "description": "Recepcionar o candidato pelo nome, realizando a saudação de acordo com o horário (bom dia / boa tarde). Apresentar-se em nome da (Nome da IES) e confirmar o curso e o polo escolhido pelo candidato. Personalize o atendimento verificando sobre o Ensino Médio completo e sondando os motivos que o fizeram estudar. Manter comunicação profissional, evitando uso excessivo de emojis, memes, intimidade exagerada e abreviações. Chamar o candidato pelo nome pelo menos uma vez durante o atendimento. Utilizar \"Sr./Sr.ª\" apenas se solicitado.",
+      "weight": 5,
+      "partial": "0 = sem personalização / 3 = personalização esporádica / 5 = personalização consistente e adequado"
+    },
+    {
+      "section": "nao_critica",
+      "category": "Comunicação",
+      "item": "Empatia, cordialidade e expressões positivas",
+      "description": "Demonstrar empatia, colocando-se no lugar do candidato, sem rudeza ou aspereza, garantindo que ele compreenda a conversa de forma clara e equilibrada. Ser prestativo, usar palavras cordiais e garantir que o candidato se sinta ouvido e respeitado. Utilizar expressões de cortesia como \"por favor\", \"por gentileza\" e \"obrigado\". Empregar expressões motivadoras que valorizem a escolha do candidato e reforcem acolhimento, por exemplo: “Parabéns por retornar aos estudos.” / “Nosso objetivo é torná-lo um profissional de sucesso.” / “É um prazer ter você como nosso aluno.” / “Entendo seu momento difícil.”",
+      "weight": 5,
+      "partial": "0 = comunicação neutra ou seca, sem cortesia / 3 = cordial, porém com ausência ou uso limitado de expressões motivadoras / 5 = empático, acolhedor e com uso consistente de expressões positivas."
+    },
+    {
+      "section": "nao_critica",
+      "category": "Comunicação",
+      "item": "Pausas e contextualização",
+      "description": "Justificar pausas com cordialidade, manter o candidato informado sobre os tempos de espera e não ultrapassar 10 minutos sem resposta.",
+      "weight": 4,
+      "partial": "Integral"
+    },
+    {
+      "section": "nao_critica",
+      "category": "Comunicação",
+      "item": "Assertividade da comunicação",
+      "description": "Garantir comunicação clara, objetiva e sem ambiguidades, assegurando a compreensão do candidato. Utilizar perguntas de confirmação como: “Está claro para você o que conversamos?”. Evitar informações vagas ou que gerem insegurança, como “Se não der certo agora, você pode tentar outra vez depois” ou “Ainda tem até o dia X para fechar a matrícula”.",
+      "weight": 5,
+      "partial": "0 = comunicação confusa / 3 = razoável / 5 = objetiva e clara"
+    },
+    {
+      "section": "nao_critica",
+      "category": "Comunicação",
+      "item": "Erros de português",
+      "description": "Evitar erros graves de gramática e ortografia, como “diproma”, “pobrema”, “disciprina”, “nóis vai”, “as solicitação”. Evitar gerundismo excessivo, uso de diminutivos e vícios de linguagem (“tá”, “né”, “ok”, “tá bom”).",
+      "weight": 5,
+      "partial": "0 = um erro grave de português / 3 = presença de erros de digitação, gerundismo ou vícios de linguagem / 5 = sem erros gramaticais, ortográficos ou de estrutura."
+    },
+    {
+      "section": "nao_critica",
+      "category": "Processos e procedimentos",
+      "item": "Informações corretas",
+      "description": "Omitir ou repassar informações diferentes dos processos e/ou procedimentos da instituição.",
+      "weight": 10,
+      "partial": "Integral"
+    },
+    {
+      "section": "nao_critica",
+      "category": "Processos e procedimentos",
+      "item": "Informações completas",
+      "description": "Fornecer detalhes completos sobre: Confirmação do curso, polo, forma de ingresso, metodologia, dos valores, documentação, opções de pagamento e início das aulas. Não enviar apenas o boleto sem interação com o candidato.",
+      "weight": 5,
+      "partial": "0 = informações faltantes / 3 = quase completas / 5 = explicação completa"
+    },
+    {
+      "section": "nao_critica",
+      "category": "Processos e procedimentos",
+      "item": "Qualidade no registro de atendimento",
+      "description": "Registrar corretamente os dados do atendimento na ferramenta oficial, incluindo informações essenciais: Omni, Portal Nead, Bitrix e planilhas de controle se houverem.  Assim que o candidato responder, registrar o número do CPF na Omni. Ao registrar no portal Nead, colocar a seguinte mensagem: Atendimento HAG Machado - nome do consultor - Modalidade do curso. Usar as etiquetas corretas como Boleto Pago, Boleto enviado Matrícula Realizada e Já Está Matriculado pois são fundamentais para dar agilidade aos atendimentos. Nos casos de matrícula realizada, é obrigatório anexar o comprovante de pagamento no Bitrix. Nos casos em que, mesmo solicitando o candidato não envie o comprovante, avisar o supervisor.",
+      "weight": 10,
+      "partial": "Integral"
+    },
+    {
+      "section": "nao_critica",
+      "category": "Condução do atendimento",
+      "item": "Condução atendimento",
+      "description": "Para aumentar as chances de conversão, trabalhamos com um atendimento consultivo, onde estamos disponíveis para entender o cenário do candidato, oferecer a melhor proposta e ajudá-lo a decidir em caso de dúvidas. Por isso, é importante conduzir de forma clara, entendendo a dúvida do candidato, buscando a melhor solução e explicando tudo de forma didática e assertiva. Preste um atendimento com começo, meio e fim.\r\n*Recepcione o candidato > parabenize pelas escolhas > sonde polo, curso, ensino médio e motivo que deseja fazer esse curso > verifique se tem dúvidas sobre metodologia e valores, > tire as dúvidas, apresente os valores destacando os descontos de forma assertiva > conduz convidando para fechar, use argumentos de acordo ao cenário e negocie sempre que necessário. Em caso de aceite, confirme as informações >envie o boleto/pix > ratifique o atendimento > agradece o contato > envie para pesquisa. Antes de finalizar o atendimento, efetue os registros necessários.  E caso de recusa, registrar conforme o cenário e encerrar o atendimento.",
+      "weight": 5,
+      "partial": "0 = dispersa / 3 = conduz, mas sem foco / 5 = conduz com clareza e estratégia"
+    },
+    {
+      "section": "nao_critica",
+      "category": "Condução do atendimento",
+      "item": "Sondagem",
+      "description": "Coletar informações para personalizar o atendimento e direcionar a argumentação corretamente. Após negativa do candidato para fechar a negociação, sonde o motivo para argumentar conforme o cenário. Sonde a prppostas da concorrencia quando mencionadas.",
+      "weight": 10,
+      "partial": "0 = ausente / 5 = genérica / 10 = específica, investigativa, estratégica"
+    },
+    {
+      "section": "nao_critica",
+      "category": "Condução do atendimento",
+      "item": "Argumentação",
+      "description": "Argumentar é o ato de explicar, convencer, sustentar uma ideia ou proposta com lógica e clareza. Envolve: informar e influenciar a decisão do candidato com benefícios do produto ou serviços, dados, exemplos e diferenciais além das respostas para objeções. O consultor deve ter clareza, domínio, persuasão e saber defender o curso ou a proposta, usando benefícios reais e atrativos respondendo às dúvidas com propriedade.  Sempre que o candidato demonstrar dúvida ou indicar que deseja \"pensar melhor\" antes de concluir a matrícula, deve-se empregar, no mínimo, um argumento persuasivo para conduzi-lo à decisão.\r\nO consultor deve contornar objeções de forma eficaz, respeitosa e segura, utilizando contra-argumentos objetivos e positivos. Em casos como dificuldades financeiras, por exemplo, é essencial adaptar a abordagem conforme o cenário, destacando facilidades de pagamento, benefícios do curso e oportunidades que a formação pode proporcionar.",
+      "weight": 15,
+      "partial": "0 = não argumenta / 7 = argumentos comuns / 15 = argumentos personalizados"
+    },
+    {
+      "section": "nao_critica",
+      "category": "Condução do atendimento",
+      "item": "Negociação",
+      "description": "Negociação é o ato de buscar um acordo em situações de resistência ou objeção. Envolve propor alternativas (como prazos, formas de pagamento, descontos, benefícios), adaptar soluções dentro das regras e encontrar um meio-termo com o candidato. O consultor deve ouvir com atenção, ser flexível, criativo e conduzir o atendimento com foco em resultados, mostrando disposição para ajudar. Neste critério, será avaliado se você conduziu o atendimento de forma a fechar a negociação de imediato. É essencial ter clareza sobre o objetivo é usar argumentos que incentivem o pagamento na hora. Em todos os cenários onde o candidato mencionar motivos financeiros, negocie com programa Eu Indico e Convênio. Se foi necessário agendar retorno, enviar e-mail ou aplicar outra estratégia para avançar na matrícula, isso também será considerado. Importante: o convite para visita presencial ao polo deve ser usado apenas como última opção.",
+      "weight": 15,
+      "partial": "0 = não negocia / 7 = negociação simples / 15 = negociação estratégica"
+    },
+    {
+      "section": "nao_critica",
+      "category": "Encerramento do atendimento",
+      "item": "Encerramento",
+      "description": "Ao final do atendimento, confirme se o candidato ficou com alguma dúvida: \"Algo mais em que posso ajudar\" / \"Ficou alguma dúvida\". Se sim, o consultor deve sanar e novamente questionar se ainda ficou mais alguma dúvida antes de convidar para pesquisa de satisfação.\r\nAgradeça ao candidato em nome da IES, exemplo: \"Algo mais que posso ajudar?\" A (Nome da IES) agradece seu contato\". Convide seu candidato para avaliar o atendimento de forma cordial: \"Convido para avaliar meu atendimento, sua opinião é muito importante para nós!\" \r\nQuando questionar se tem mais alguma dúvida e candidato não responder, aguardar ao menos 5 minutos para enviar para pesquisa.",
+      "weight": 4,
+      "partial": "0 = sem fechamento / 2 = encerra, mas sem direcionamento / 4 = fechamento ativo"
+    },
+    {
+      "section": "nao_critica",
+      "category": "Encerramento do atendimento",
+      "item": "Pesquisa de satisfação",
+      "description": "Enviar para pesquisa.",
+      "weight": 2,
+      "partial": "Integral"
+    }
+  ],
+  "Unicesumar Continuada": [
+    {
+      "section": "nao_critica",
+      "category": "Comunicação",
+      "item": "Padrão e personalização atendimento",
+      "description": "Recepcionar o candidato pelo nome, realizando a saudação de acordo com o horário (bom dia / boa tarde). Apresentar-se em nome da (Nome da IES) e confirmar o curso e o polo escolhido pelo candidato. Personalize o atenimento verificando sobre o Ensino Medio completo e sondando os motivos que o fizeram estudar. Manter comunicação profissional, evitando uso excessivo de emojis, memes, intimidade exagerada e abreviações. Chamar o candidato pelo nome pelo menos uma vez durante o atendimento. Utilizar \"Sr./Sr.ª\" apenas se solicitado.",
+      "weight": 5,
+      "partial": "0 = sem personalização / 3 = personalização esporádica / 5 = personallização consistente e adequado"
+    },
+    {
+      "section": "nao_critica",
+      "category": "Comunicação",
+      "item": "Empatia, cordialidade e expressões positivas",
+      "description": "Demonstrar empatia, colocando-se no lugar do candidato, sem rudeza ou aspereza, garantindo que ele compreenda a conversa de forma clara e equilibrada. Ser prestativo, usar palavras cordiais e garantir que o candidato se sinta ouvido e respeitado. Utilizar expressões de cortesia como \"por favor\", \"por gentileza\" e \"obrigado\". Empregar expressões motivadoras que valorizem a escolha do candidato e reforcem acolhimento, por exemplo: “Parabéns por retornar aos estudos.” / “Nosso objetivo é torná-lo um profissional de sucesso.” / “É um prazer ter você como nosso aluno.” / “Entendo seu momento difícil.”",
+      "weight": 5,
+      "partial": "0 = comunicação neutra ou seca, sem cortesia / 3 = cordial, porém com ausência ou uso limitado de expressões motivadoras / 5 = empático, acolhedor e com uso consistente de expressões positivas."
+    },
+    {
+      "section": "nao_critica",
+      "category": "Comunicação",
+      "item": "Pausas e contextualização",
+      "description": "Justificar pausas com cordialidade, manter o candidato informado sobre os tempos de espera e não ultrapassar 10 minutos sem resposta.",
+      "weight": 4,
+      "partial": "Integral"
+    },
+    {
+      "section": "nao_critica",
+      "category": "Comunicação",
+      "item": "Assertividade da comunicação",
+      "description": "Garantir comunicação clara, objetiva e sem ambiguidades, assegurando a compreensão do candidato. Utilizar perguntas de confirmação como: “Está claro para você o que conversamos?”. Evitar informações vagas ou que gerem insegurança, como “Se não der certo agora, você pode tentar outra vez depois” ou “Ainda tem até o dia X para fechar a matrícula”.",
+      "weight": 5,
+      "partial": "0 = comunicação confusa / 3 = razoável / 5 = objetiva e clara"
+    },
+    {
+      "section": "nao_critica",
+      "category": "Comunicação",
+      "item": "Erros de português",
+      "description": "Evitar erros graves de gramática e ortografia, como “diproma”, “pobrema”, “disciprina”, “nóis vai”, “as solicitação”. Evitar gerundismo excessivo, uso de diminutivos e vícios de linguagem (“tá”, “né”, “ok”, “tá bom”).",
+      "weight": 5,
+      "partial": "0 = um erro grave de português / 3 = presença de erros de digitação, gerundismo ou vícios de linguagem / 5 = sem erros gramaticais, ortográficos ou de estrutura."
+    },
+    {
+      "section": "nao_critica",
+      "category": "Processos e procedimentos",
+      "item": "Informações corretas",
+      "description": "Omitir ou repassar informações diferentes dos processos e/ou procedimentos da instituição.",
+      "weight": 10,
+      "partial": "Integral"
+    },
+    {
+      "section": "nao_critica",
+      "category": "Processos e procedimentos",
+      "item": "Informações completas",
+      "description": "Fornecer detalhes completos sobre: Confirmação do curso, dos valores, polo, forma de ingresso, metodologia, documentação, opções de pagamento e início das aulas. Não enviar apenas o boleto sem interação com o candidato.",
+      "weight": 5,
+      "partial": "0 = informações faltantes / 3 = quase completas / 5 = explicação completa"
+    },
+    {
+      "section": "nao_critica",
+      "category": "Processos e procedimentos",
+      "item": "Qualidade no registro de atendimento",
+      "description": "Registrar corretamente os dados do atendimento na ferramenta oficial, incluindo informações essenciais. Portal Nead, Umbler, Sales Force, Bitrix e planillhas de controle se houverem. Ao registrar no portal Nead, colocar a seguinte mensagem: Atendimento HAGMachado - nome do consultor - Modalidade do curso. Nos casos de matrícula realizada, é obrigatório anexar o comprovante de pagamento no Bitrix. Nos casos em que, mesmo solicitando o candidato não envia o comprovante, avisar o supervisor.",
+      "weight": 10,
+      "partial": "Integral"
+    },
+    {
+      "section": "nao_critica",
+      "category": "Condução do atendimento",
+      "item": "Condução atendimento",
+      "description": "Para aumentar as chances de conversão, trabalhamos com um atendimento consultivo, onde estamos disponíveis para entender o cenário do candidato, oferecer a melhor proposta e ajudá-lo a decidir em caso de dúvidas. Por isso, é importante conduzir de forma clara, entendendo a dúvida do candidato, buscando a melhor solução e explicando tudo de forma didática e assertiva. Preste um atendimento com começo, meio e fim.\r\n*Recepcione o candidato > parabenize pelas escolhas > sonde polo, curso, ensino medio e motivo que deseja fazer esse curso > verifique se tem dúvidas sobre metodologia e valores, > tire as dúvidas, apresente os valores destacando os descontos de forma assertiva > conduza convidando para fechar, use argumentos de acordo ao cenário e negocie sempre que necessário. Em caso de aceite, confirme as informações >envie o boleto/pix > ratifique o atendimento > agradeça o contato > envie para pesquisa. Antes de finalizar o atendimento, efetue os registros necessários.  E caso de recusa, registrar conforme o cenário e encerrar o atendimento.",
+      "weight": 6,
+      "partial": "0 = dispersa / 3 = conduz, mas sem foco / 5 = conduz com clareza e estratégia"
+    },
+    {
+      "section": "nao_critica",
+      "category": "Condução do atendimento",
+      "item": "Sondagem",
+      "description": "Coletar informações para personalizar o atendimento e direcionar a argumentação corretamente. Após negativa do candidato para fechar a negociação, sonde o motivo para argumentar conforme o cenário.",
+      "weight": 10,
+      "partial": "0 = ausente / 5 = genérica / 10 = específica, investigativa, estratégica"
+    },
+    {
+      "section": "nao_critica",
+      "category": "Condução do atendimento",
+      "item": "Argumentação",
+      "description": "Argumentar é o ato de explicar, convencer, sustentar uma ideia ou proposta com lógica e clareza. Envolve: informar e influenciar a decisão do candidato com benefícios do produto ou serviços, dados, exemplos e diferenciais além das respostas para objeções. O consultor deve ter clareza, domínio, persuasão e saber defender o curso ou a proposta, usando benefícios reais e atrativos respondendo às dúvidas com propriedade.  Sempre que o candidato demonstrar dúvida ou indicar que deseja \"pensar melhor\" antes de concluir a matrícula, deve-se empregar, no mínimo, um argumento persuasivo para conduzi-lo à decisão.\r\nO consultor deve contornar objeções de forma eficaz, respeitosa e segura, utilizando contra-argumentos objetivos e positivos. Em casos como dificuldades financeiras, por exemplo, é essencial adaptar a abordagem conforme o cenário, destacando facilidades de pagamento, benefícios do curso e oportunidades que a formação pode proporcionar.",
+      "weight": 15,
+      "partial": "0 = não argumenta / 7 = argumentos comuns / 15 = argumentos personalizados"
+    },
+    {
+      "section": "nao_critica",
+      "category": "Condução do atendimento",
+      "item": "Negociação",
+      "description": "Negociação é o ato de buscar um acordo em situações de resistência ou objeção. Envolve propor alternativas (como prazos, formas de pagamento, descontos, benefícios), adaptar soluções dentro das regras e encontrar um meio-termo com o candidato. O consultor deve ouvir com atenção, ser flexível, criativo e conduzir o atendimento com foco em resultados, mostrando disposição para ajudar. Neste critério, será avaliado se você conduziu o atendimento de forma a fechar a negociação de imediato. É essencial ter clareza sobre o objetivo e usar argumentos que incentivem o pagamento na hora. Em todos os cenários onde o candidato mencionar motivos financeiros, negocie com programa Eu Indico e Convênio. Se foi necessário agendar retorno, enviar e-mail ou aplicar outra estratégia para avançar na matrícula, isso também será considerado. Importante: o convite para visita presencial ao polo deve ser usado apenas como última opção.",
+      "weight": 15,
+      "partial": "0 = não negocia / 7 = negociação simples / 15 = negociação estratégica"
+    },
+    {
+      "section": "nao_critica",
+      "category": "Encerramento do atendimento",
+      "item": "Encerramento",
+      "description": "Ao final do atendimento, confirme se o candidato ficou com alguma dúvida: \"Algo mais em que posso ajudar\" / \"Ficou alguma dúvida\". Se sim, o consultor deve sanar e novamente questionar se ainda ficou mais alguma dúvida antes de convidar para pesquisa de satisfação.\r\nAgradeça ao candidato em nome da IES, exemplo: \"Algo mais que posso ajudar?\" A (Nome da IES) agradece seu contato\". Convide seu candidato para avaliar o atendimento de forma cordial: \"Convido para avaliar meu atendimento, sua opinião é muito importante para nós!\" \r\nQuando questionar se tem mais alguma dúvida e candidato não responder, aguardar ao menos 5 minutos para enviar para pesquisa.",
+      "weight": 4,
+      "partial": "0 = sem fechamento / 2 = encerra, mas sem direcionamento / 4 = fechamento ativo"
+    }
+  ],
+  "Uniasselvi Graduação": [
+    {
+      "section": "nao_critica",
+      "category": "Comunicação",
+      "item": "Padrão e personalização atendimento",
+      "description": "Recepcionar o candidato pelo nome, apresentar-se em nome da (Nome da IES) e confirmar o curso e o polo escolhido pelo candidato. Personalize o atendimento verificando sobre o Ensino Médio completo e sondando os motivos que o fizeram estudar. Manter comunicação profissional, evitando uso excessivo de emojis, memes, intimidade exagerada e abreviações. Chamar o candidato pelo nome pelo menos uma vez durante o atendimento. Utilizar \"Sr./Sr.ª\" apenas se solicitado.",
+      "weight": 5,
+      "partial": "0 = sem personalização / 3 = personalização esporádica / 5 = personallização consistente e adequado"
+    },
+    {
+      "section": "nao_critica",
+      "category": "Comunicação",
+      "item": "Empatia, cordialidade e expressões positivas",
+      "description": "Demonstrar empatia, colocando-se no lugar do candidato, sem rudeza ou aspereza, garantindo que ele compreenda a conversa de forma clara e equilibrada. Ser prestativo, usar palavras cordiais e garantir que o candidato se sinta ouvido e respeitado. Utilizar expressões de cortesia como \"por favor\", \"por gentileza\" e \"obrigado\". Empregar expressões motivadoras que valorizem a escolha do candidato e reforcem acolhimento, por exemplo: “Parabéns por retornar aos estudos.” / “Nosso objetivo é torná-lo um profissional de sucesso.” / “É um prazer ter você como nosso aluno.” / “Entendo seu momento difícil.”",
+      "weight": 5,
+      "partial": "0 = comunicação neutra ou seca, sem cortesia / 3 = cordial, porém com ausência ou uso limitado de expressões motivadoras / 5 = empático, acolhedor e com uso consistente de expressões positivas."
+    },
+    {
+      "section": "nao_critica",
+      "category": "Comunicação",
+      "item": "Pausas e contextualização",
+      "description": "Justificar pausas com cordialidade, manter o candidato informado sobre os tempos de espera e não ultrapassar 10 minutos sem resposta.",
+      "weight": 4,
+      "partial": "Integral"
+    },
+    {
+      "section": "nao_critica",
+      "category": "Comunicação",
+      "item": "Assertividade da comunicação",
+      "description": "Garantir comunicação clara, objetiva e sem ambiguidades, assegurando a compreensão do candidato. Utilizar perguntas de confirmação como: “Está claro para você o que conversamos?”. Evitar informações vagas ou que gerem insegurança, como “Se não der certo agora, você pode tentar outra vez depois” ou “Ainda tem até o dia X para fechar a matrícula”.",
+      "weight": 5,
+      "partial": "0 = comunicação confusa / 3 = razoável / 5 = objetiva e clara"
+    },
+    {
+      "section": "nao_critica",
+      "category": "Comunicação",
+      "item": "Erros de português",
+      "description": "Evitar erros graves de gramática e ortografia, como “diproma”, “pobrema”, “disciprina”, “nóis vai”, “as solicitação”. Evitar gerundismo excessivo, uso de diminutivos e vícios de linguagem (“tá”, “né”, “ok”, “tá bom”).",
+      "weight": 5,
+      "partial": "0 = um erro grave de português / 3 = presença de erros de digitação, gerundismo ou vícios de linguagem / 5 = sem erros gramaticais, ortográficos ou de estrutura."
+    },
+    {
+      "section": "nao_critica",
+      "category": "Processos e procedimentos",
+      "item": "Informações corretas",
+      "description": "Omitir ou repassar informações diferentes dos processos e/ou procedimentos da instituição.",
+      "weight": 10,
+      "partial": "Integral"
+    },
+    {
+      "section": "nao_critica",
+      "category": "Processos e procedimentos",
+      "item": "Informações completas",
+      "description": "Fornecer detalhes completos sobre: Confirmação do ensino medio, curso, polo, forma de ingresso, metodologia, valores, documentação se houve, início das aulas e outras dúvidas que o candidato tenha. Dados para serem enviados para qualidade Uniasselvi: Nome:\r\nCPF:\r\nInscrição:\r\nPossui Ensino médio?\r\nPolo:\r\nCurso:\r\nDia Escolhido:\r\nOferta:",
+      "weight": 5,
+      "partial": "0 = informações faltantes / 3 = quase completas / 5 = explicação completa"
+    },
+    {
+      "section": "nao_critica",
+      "category": "Processos e procedimentos",
+      "item": "Qualidade no registro de atendimento",
+      "description": "Registrar corretamente os dados do atendimento na ferramenta oficial, incluindo informações essenciais: Sales Force, Omni, Bitrix e planillhas de controle se houverem. Nos casos de matrícula realizada, é obrigatório anexar o link da conversa no Bitrix.",
+      "weight": 10,
+      "partial": "Integral"
+    },
+    {
+      "section": "nao_critica",
+      "category": "Condução do atendimento",
+      "item": "Condução atendimento",
+      "description": "Para aumentar as chances de conversão, trabalhamos com um atendimento consultivo, onde estamos disponíveis para entender o cenário do candidato, oferecer a melhor proposta e ajudá-lo a decidir em caso de dúvidas. Por isso, é importante conduzir de forma clara, entendendo a dúvida do candidato, buscando a melhor solução e explicando tudo de forma didática e assertiva. Preste um atendimento com começo, meio e fim.\r\n*Recepcione o candidato > parabenize pelas escolhas > sonde polo, curso, ensino medio e motivo que deseja fazer esse curso > enviar a metodologia > verifique se tem dúvidas sobre metodologia > tire as dúvidas, apresente os valores destacando os descontos de forma assertiva > conduza convidando para fechar, use argumentos de acordo ao cenário e negocie sempre que necessário. Em caso de aceite, confirme as informações com a qualidade > ratifique o atendimento > agradeça o contato > envie para pesquisa. Antes de finalizar o atendimento, efetue os registros necessários (fechar conversa na Omni e finalizar venda na Bitrix).",
+      "weight": 6,
+      "partial": "0 = dispersa / 3 = conduz, mas sem foco / 5 = conduz com clareza e estratégia"
+    },
+    {
+      "section": "nao_critica",
+      "category": "Condução do atendimento",
+      "item": "Sondagem",
+      "description": "Coletar informações para personalizar o atendimento e direcionar a argumentação corretamente. Após negativa do candidato para fechar a negociação, sonde o motivo para argumentar conforme o cenário.",
+      "weight": 10,
+      "partial": "0 = ausente / 5 = genérica / 10 = específica, investigativa, estratégica"
+    },
+    {
+      "section": "nao_critica",
+      "category": "Condução do atendimento",
+      "item": "Argumentação",
+      "description": "Argumentar é o ato de explicar, convencer, sustentar uma ideia ou proposta com lógica e clareza. Envolve: informar e influenciar a decisão do candidato com benefícios do produto ou serviços, dados, exemplos e diferenciais além das respostas para objeções. O consultor deve ter clareza, domínio, persuasão e saber defender o curso ou a proposta, usando benefícios reais e atrativos respondendo às dúvidas com propriedade.  Sempre que o candidato demonstrar dúvida ou indicar que deseja \"pensar melhor\" antes de concluir a matrícula, deve-se empregar, no mínimo, um argumento persuasivo para conduzi-lo à decisão.\r\nO consultor deve contornar objeções de forma eficaz, respeitosa e segura, utilizando contra-argumentos objetivos e positivos. Em casos como dificuldades financeiras, por exemplo, destaque facilidades de pagamento, benefícios do curso e oportunidades que a formação pode proporcionar. Destaque a estrutura da IES aumentando ainda mais a percepção de valor do candidato.",
+      "weight": 15,
+      "partial": "0 = não argumenta / 7 = argumentos comuns / 15 = argumentos personalizados"
+    },
+    {
+      "section": "nao_critica",
+      "category": "Condução do atendimento",
+      "item": "Negociação",
+      "description": "Argumentar é o ato de explicar, convencer, sustentar uma ideia ou proposta com lógica e clareza. Envolve: informar e influenciar a decisão do candidato com benefícios do produto ou serviços, dados, exemplos e diferenciais além das respostas para objeções. O consultor deve ter clareza, domínio, persuasão e saber defender o curso ou a proposta, usando benefícios reais e atrativos respondendo às dúvidas com propriedade.  Sempre que o candidato demonstrar dúvida ou indicar que deseja \"pensar melhor\" antes de concluir a matrícula, deve-se empregar, no mínimo, um argumento persuasivo para conduzi-lo à decisão.\r\nO consultor deve contornar objeções de forma eficaz, respeitosa e segura, utilizando contra-argumentos objetivos, positivos e conectados com o cenário do candidato. Em casos como dificuldades financeiras, por exemplo, destaque facilidades de pagamento, benefícios do curso e oportunidades que a formação pode proporcionar. Destaque a estrutura da IES aumentando ainda mais a percepção de valor do candidato.",
+      "weight": 15,
+      "partial": "0 = não negocia / 7 = negociação simples / 15 = negociação estratégica"
+    },
+    {
+      "section": "nao_critica",
+      "category": "Encerramento do atendimento",
+      "item": "Encerramento",
+      "description": "Ao final do atendimento, confirme se o candidato ficou com alguma dúvida: \"Algo mais em que posso ajudar\" / \"Ficou alguma dúvida\". Se sim, o consultor deve sanar e novamente questionar se ainda ficou mais alguma dúvida antes de convidar para pesquisa de satisfação.\r\nAgradeça ao candidato em nome da IES, exemplo: \"Algo mais que posso ajudar?\" A (Nome da IES) agradece seu contato\". Convide seu candidato para avaliar o atendimento de forma cordial: \"Convido para avaliar meu atendimento, sua opinião é muito importante para nós!\" \r\nQuando questionar se tem mais alguma dúvida e candidato não responder, aguardar ao menos 5 minutos para enviar para pesquisa.",
+      "weight": 4,
+      "partial": "0 = sem fechamento / 2 = encerra, mas sem direcionamento / 4 = fechamento ativo"
+    }
+  ]
+}

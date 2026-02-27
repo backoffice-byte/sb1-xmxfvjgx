@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Importar Metas - Gestão HAG</title>
+    <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            padding: 40px;
+            max-width: 800px;
+            width: 100%;
+        }
+
+        h1 {
+            color: #1a202c;
+            margin-bottom: 8px;
+            font-size: 28px;
+        }
+
+        .subtitle {
+            color: #718096;
+            margin-bottom: 32px;
+            font-size: 14px;
+        }
+
+        .upload-area {
+            border: 2px dashed #cbd5e0;
+            border-radius: 12px;
+            padding: 40px;
+            text-align: center;
+            transition: all 0.3s;
+            cursor: pointer;
+            background: #f7fafc;
+        }
+
+        .upload-area:hover {
+            border-color: #667eea;
+            background: #edf2f7;
+        }
+
+        .upload-area.dragover {
+            border-color: #667eea;
+            background: #e6f2ff;
+        }
+
+        input[type="file"] {
+            display: none;
+        }
+
+        .upload-icon {
+            font-size: 48px;
+            margin-bottom: 16px;
+        }
+
+        .button {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.2s;
+            margin-top: 16px;
+        }
+
+        .button:hover {
+            transform: translateY(-2px);
+        }
+
+        .button:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        .preview {
+            margin-top: 24px;
+            max-height: 400px;
+            overflow-y: auto;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #e2e8f0;
+            font-size: 14px;
+        }
+
+        th {
+            background: #f7fafc;
+            font-weight: 600;
+            color: #2d3748;
+            position: sticky;
+            top: 0;
+        }
+
+        .status {
+            padding: 8px 16px;
+            border-radius: 8px;
+            font-size: 14px;
+            margin-top: 16px;
+        }
+
+        .status.success {
+            background: #c6f6d5;
+            color: #22543d;
+        }
+
+        .status.error {
+            background: #fed7d7;
+            color: #742a2a;
+        }
+
+        .status.info {
+            background: #bee3f8;
+            color: #2c5282;
+        }
+
+        .loading {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            border: 3px solid #f3f3f3;
+            border-top: 3px solid #667eea;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin-right: 8px;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>📊 Importar Metas por Colaborador</h1>
+        <p class="subtitle">Envie o arquivo Excel com as metas distribuídas</p>
+
+        <div class="upload-area" id="uploadArea">
+            <div class="upload-icon">📁</div>
+            <p style="margin-bottom: 8px; font-weight: 600; color: #2d3748;">
+                Clique ou arraste o arquivo aqui
+            </p>
+            <p style="font-size: 12px; color: #718096;">
+                Formatos aceitos: .xlsx, .xls
+            </p>
+            <input type="file" id="fileInput" accept=".xlsx,.xls">
+        </div>
+
+        <div id="preview"></div>
+        <div id="status"></div>
+
+        <button id="importBtn" class="button" style="display: none;">
+            Importar para o Banco de Dados
+        </button>
+    </div>
+
+    <script type="module">
+        import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm';
+
+        const SUPABASE_URL = 'https://feuawicxtfcusjegdqvr.supabase.co';
+        const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImZldWF3aWN4dGZjdXNqZWdkcXZyIiwicm9sZSI6ImFub24iLCJpYXQiOjE3MzQ1MjA0NTYsImV4cCI6MjA1MDA5NjQ1Nn0.rA7kJL4ov5kY4HlWnOaT1fH33SnBR-yXKu31rHLY0W4';
+
+        const supabase = createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+
+        let parsedData = [];
+
+        const uploadArea = document.getElementById('uploadArea');
+        const fileInput = document.getElementById('fileInput');
+        const preview = document.getElementById('preview');
+        const status = document.getElementById('status');
+        const importBtn = document.getElementById('importBtn');
+
+        uploadArea.addEventListener('click', () => fileInput.click());
+
+        uploadArea.addEventListener('dragover', (e) => {
+            e.preventDefault();
+            uploadArea.classList.add('dragover');
+        });
+
+        uploadArea.addEventListener('dragleave', () => {
+            uploadArea.classList.remove('dragover');
+        });
+
+        uploadArea.addEventListener('drop', (e) => {
+            e.preventDefault();
+            uploadArea.classList.remove('dragover');
+            const file = e.dataTransfer.files[0];
+            if (file) processFile(file);
+        });
+
+        fileInput.addEventListener('change', (e) => {
+            const file = e.target.files[0];
+            if (file) processFile(file);
+        });
+
+        function processFile(file) {
+            const reader = new FileReader();
+
+            reader.onload = (e) => {
+                try {
+                    const data = new Uint8Array(e.target.result);
+                    const workbook = XLSX.read(data, { type: 'array' });
+                    const firstSheet = workbook.Sheets[workbook.SheetNames[0]];
+                    const jsonData = XLSX.utils.sheet_to_json(firstSheet);
+
+                    parsedData = jsonData.map(row => ({
+                        colaborador: row['COLABORADOR'] || row['Colaborador'] || row['colaborador'],
+                        meta: parseInt(row['META'] || row['Meta'] || row['meta'] || 0),
+                        produto: row['PRODUTO'] || row['Produto'] || row['produto'] || 'UNIASSELVI GRADUAÇÃO'
+                    })).filter(row => row.colaborador && row.meta > 0);
+
+                    displayPreview();
+                    importBtn.style.display = 'block';
+                    showStatus(`${parsedData.length} colaboradores encontrados`, 'info');
+                } catch (error) {
+                    showStatus('Erro ao processar arquivo: ' + error.message, 'error');
+                }
+            };
+
+            reader.readAsArrayBuffer(file);
+        }
+
+        function displayPreview() {
+            const html = `
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Colaborador</th>
+                            <th>Meta</th>
+                            <th>Produto</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        ${parsedData.map(row => `
+                            <tr>
+                                <td>${row.colaborador}</td>
+                                <td>${row.meta}</td>
+                                <td>${row.produto}</td>
+                            </tr>
+                        `).join('')}
+                    </tbody>
+                </table>
+            `;
+
+            preview.innerHTML = `<div class="preview">${html}</div>`;
+        }
+
+        function showStatus(message, type) {
+            status.innerHTML = `<div class="status ${type}">${message}</div>`;
+        }
+
+        importBtn.addEventListener('click', async () => {
+            importBtn.disabled = true;
+            showStatus('<span class="loading"></span>Importando metas...', 'info');
+
+            try {
+                let successCount = 0;
+                let errorCount = 0;
+
+                for (const row of parsedData) {
+                    const { data: consultant, error: consultantError } = await supabase
+                        .from('consultants')
+                        .select('id')
+                        .ilike('profiles.full_name', `%${row.colaborador}%`)
+                        .single();
+
+                    if (consultantError || !consultant) {
+                        console.log(`Colaborador não encontrado: ${row.colaborador}`);
+                        errorCount++;
+                        continue;
+                    }
+
+                    const { error: updateError } = await supabase
+                        .from('consultants')
+                        .update({
+                            individual_goal: row.meta,
+                            product: row.produto
+                        })
+                        .eq('id', consultant.id);
+
+                    if (updateError) {
+                        console.error(`Erro ao atualizar ${row.colaborador}:`, updateError);
+                        errorCount++;
+                    } else {
+                        successCount++;
+                    }
+                }
+
+                showStatus(
+                    `✅ Importação concluída! ${successCount} atualizados, ${errorCount} erros`,
+                    successCount > 0 ? 'success' : 'error'
+                );
+
+                importBtn.textContent = 'Importação Concluída';
+            } catch (error) {
+                showStatus('❌ Erro na importação: ' + error.message, 'error');
+                importBtn.disabled = false;
+            }
+        });
+    </script>
+</body>
+</html>
